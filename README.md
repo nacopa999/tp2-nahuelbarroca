@@ -25,6 +25,8 @@ También se puede abrir un archivo desde el inicio:
 node --import tsx edit.jsx empleados.csv
 ```
 
+También es posible guardar los cambios realizados desde la aplicación presionando `G` e indicando el nombre del archivo de destino.
+
 ## Controles
 
 - Flechas: navegar entre celdas.
